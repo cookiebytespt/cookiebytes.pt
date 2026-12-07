@@ -3,6 +3,7 @@
   --bon-sky: #86C6E8; --bon-navy: #1B2A5B; --bon-pink: #E85C8A;
   --bri-red: #C8102E; --bri-ink: #1C1C1E; --bri-paper: #F4F1EC;
   --sob-sugar: #FFFBF7; --sob-blue: #A9CBE3; --sob-choc: #5A3A2A; --sob-blush: #F2C4CE;
+  --lux-bg: #0B0B0C; --lux-card: #141416; --lux-line: #2A2A2C; --lux-ink: #F1EEE6; --lux-gold: #E3B23C;
 }
 
 .container { max-width: 1100px; margin: 0 auto; }
@@ -136,6 +137,25 @@ a.btn-ghost:hover { color: var(--cookie); }
 .mock-bri .m-card.skeleton .thumb { background: repeating-linear-gradient(90deg, #EEE9E1 0, #EEE9E1 40%, #F7F4EF 50%, #EEE9E1 60%); background-size: 200% 100%; animation: shimmer 1.6s linear infinite; }
 .mock-bri .m-card.skeleton i { background: #EEE9E1; }
 @keyframes shimmer { to { background-position: -200% 0; } }
+
+/* -- LuxCar mock (dark, gold, service picker + estimate) -- */
+.mock-lux { position: absolute; inset: 0; background: var(--lux-bg); font-family: 'Outfit', sans-serif; color: var(--lux-ink); }
+.mock-lux .m-nav { height: 9%; border-bottom: 1px solid var(--lux-line); display: flex; align-items: center; justify-content: space-between; padding: 0 5%; }
+.mock-lux .m-nav b { font-family: 'DM Mono', monospace; font-weight: 500; font-size: 0.55rem; letter-spacing: 0.22em; background: linear-gradient(90deg, #F6D26B, #C4932C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mock-lux .m-nav span { display: flex; gap: 6px; } .mock-lux .m-nav span i { display: block; width: 18px; height: 4px; border-radius: 2px; background: rgba(241,238,230,0.25); }
+.mock-lux .m-hero { position: absolute; top: 9%; left: 0; right: 0; height: 27%; background: radial-gradient(60% 80% at 50% 30%, #1A1710, var(--lux-bg)); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.mock-lux .m-hero h4 { font-family: 'Fraunces', serif; font-weight: 700; font-size: clamp(0.8rem, 2.2vw, 1.15rem); background: linear-gradient(90deg, #F6D26B, #C4932C 55%, #D9DBE0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mock-lux .m-hero small { font-size: 0.42rem; color: #A39F95; margin-top: 3px; }
+.mock-lux .m-body { position: absolute; top: 40%; left: 6%; right: 6%; bottom: 6%; display: grid; grid-template-columns: 1.5fr 1fr; gap: 5%; align-items: start; }
+.mock-lux .m-svc { display: grid; gap: 6%; align-content: start; }
+.mock-lux .m-svc div { display: flex; justify-content: space-between; align-items: center; background: var(--lux-card); border: 1px solid var(--lux-line); border-radius: 5px; padding: 5px 7px; font-size: 0.45rem; }
+.mock-lux .m-svc div.on { border-color: var(--lux-gold); background: #1B1810; }
+.mock-lux .m-svc div b { color: var(--lux-gold); font-weight: 600; }
+.mock-lux .m-est { background: #121110; border: 1px solid #3A3220; border-radius: 6px; padding: 8% 10%; display: flex; flex-direction: column; gap: 6px; }
+.mock-lux .m-est small { font-family: 'DM Mono', monospace; font-size: 0.38rem; letter-spacing: 0.14em; color: #A39F95; text-transform: uppercase; }
+.mock-lux .m-est strong { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--lux-gold); }
+.mock-lux .m-est em { font-style: normal; font-size: 0.4rem; color: #7FD49A; }
+.mock-lux .m-est i { margin-top: 8px; display: block; height: 14px; border-radius: 4px; background: linear-gradient(90deg, #F6D26B, #C4932C); }
 
 /* ---------- progress ---------- */
 .progress { margin-bottom: 1.8rem; }

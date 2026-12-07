@@ -1,7 +1,7 @@
 {%- comment -%}
 Browser-frame preview for a portfolio project.
 Usage: {% include project-mock.html project=p %}
-Uses p.screenshot if set; otherwise draws a CSS mock chosen by p.mock (bonanca | brindigrafica | sobremesas).
+Uses p.screenshot if set; otherwise draws a CSS mock chosen by p.mock (bonanca | brindigrafica | sobremesas | luxcar).
 {%- endcomment -%}
 {%- include i18n.html -%}
 {%- assign p = include.project -%}
@@ -47,6 +47,15 @@ Uses p.screenshot if set; otherwise draws a CSS mock chosen by p.mock (bonanca |
       <div class="m-scallop"></div>
       <div class="m-chips"><i class="on">Casamentos</i><i>Batizados</i><i>Aniversários</i></div>
       <div class="m-grid"><div style="background:#F6DDE3">🍰</div><div style="background:#DCEAF4">🍪</div><div style="background:#EFE3D6">🧁</div><div style="background:#F6DDE3">🍓</div></div>
+    </div>
+  {%- elsif p.mock == 'luxcar' -%}
+    <div class="mock mock-lux" role="img" aria-label="{{ t.portfolio.mock_home_label }} · {{ p.title }}">
+      <div class="m-nav"><b>LUXCAR</b><span><i></i><i></i><i></i></span></div>
+      <div class="m-hero"><h4>Seu carro, nosso brilho.</h4><small>Escolha os serviços e veja o preço na hora.</small></div>
+      <div class="m-body">
+        <div class="m-svc"><div class="on">Exterior <b>20 €</b></div><div class="on">Interior simples <b>10 €</b></div><div>Interior completo <b>30 €</b></div><div>Chassis <b>10 €</b></div></div>
+        <div class="m-est"><small>Estimativa</small><strong>25 €</strong><em>Pacote −5 €</em><i></i></div>
+      </div>
     </div>
   {%- else -%}
     <div class="mock mock-generic" role="img" aria-label="{{ p.title }}"><span>{{ p.emoji | default: '🍪' }}</span></div>
