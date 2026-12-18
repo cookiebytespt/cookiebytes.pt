@@ -5,7 +5,7 @@ client: Comissão de Festas · Vila Praia de Âncora, Caminha
 kind: Event website
 year: 2026
 status: live            # live | wip
-order: 1                # lower = shown first
+order: 1                # higher = shown first (newest on top)
 description: The official home of Vila Praia de Âncora's biggest week of the year — programme, festival committee and merch, in Portuguese and English.
 site_url: https://festasnsrabonanca.com/
 tagline: "// nós somos maresia"
