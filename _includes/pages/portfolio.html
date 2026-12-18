@@ -3,7 +3,7 @@ Portfolio listing, shared by /portfolio/ and /pt/portfolio/. Shows the projects 
 {%- endcomment -%}
 {%- include i18n.html -%}
 {%- assign tp = t.portfolio -%}
-{%- assign projects = site.portfolio | where: "lang", lang | sort: "order" -%}
+{%- assign projects = site.portfolio | where: "lang", lang | sort: "order" | reverse -%}
 {%- assign live = projects | where: "status", "live" | size -%}
 {%- assign wip = projects | where: "status", "wip" | size -%}
 <header class="work-hero">
