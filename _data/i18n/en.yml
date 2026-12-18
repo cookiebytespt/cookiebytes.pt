@@ -119,3 +119,34 @@ blog:
     studio: studio
     tech: tech
     crew: crew
+
+brand:
+  title: Brand kit
+  description: Download the CookieBytes logo — print-ready SVG, PNG and PDF files for light and dark backgrounds.
+  footer_link: Brand kit
+  label: "// brand kit"
+  hero_title_html: Take a <em>cookie</em>.
+  hero_sub: "Our logo, ready for print and screen. Everything is vector, with the text already outlined, so it stays crisp from a business card to a banner."
+  download_all: Download everything (.zip)
+  formats: SVG · PNG · PDF
+  alt: CookieBytes logo
+  svg_hint: Vector, for web and print shops
+  png_hint: Transparent PNG, 4000 px wide
+  pdf_hint: Vector PDF, ready for print
+  groups:
+    horizontal: { title: Horizontal, text: "The main logo. Use it wherever there's room for it, like letterheads, websites, signs and invoices." }
+    stacked: { title: Stacked, text: "For square or narrow spaces, like stickers, merch and social profiles." }
+    icon: { title: Cookie icon, text: "Just the cookie. For favicons, app icons and anywhere the name is already nearby." }
+  variants:
+    color: Colour, for light backgrounds
+    color_on_dark: Colour, for dark backgrounds
+    black: Black, one colour
+    white: White, one colour
+  colours_title: Colours
+  rules_title: A few house rules
+  rules:
+    - Leave some breathing room around the logo, at least the height of the "C" on every side.
+    - Don't stretch, rotate, recolour or add effects to it. Use the one-colour versions when colour isn't possible.
+    - On photos or busy backgrounds, pick whichever version has the most contrast.
+  contact_before: Need another format or something custom?
+  contact_link: Get in touch

@@ -119,3 +119,34 @@ blog:
     studio: estúdio
     tech: tech
     crew: equipa
+
+brand:
+  title: Marca
+  description: Descarregue o logótipo da CookieBytes — ficheiros SVG, PNG e PDF prontos a imprimir, para fundos claros e escuros.
+  footer_link: Marca
+  label: "// kit de marca"
+  hero_title_html: Leve uma <em>bolacha</em>.
+  hero_sub: "O nosso logótipo, pronto para impressão e ecrã. É tudo vetorial e com o texto já convertido em contornos, por isso fica nítido de um cartão de visita a uma faixa."
+  download_all: Descarregar tudo (.zip)
+  formats: SVG · PNG · PDF
+  alt: Logótipo da CookieBytes
+  svg_hint: Vetorial, para web e gráficas
+  png_hint: PNG transparente, 4000 px de largura
+  pdf_hint: PDF vetorial, pronto a imprimir
+  groups:
+    horizontal: { title: Horizontal, text: "O logótipo principal. Use-o sempre que houver espaço, como em papel timbrado, sites, sinalética e faturas." }
+    stacked: { title: Vertical, text: "Para espaços quadrados ou estreitos, como autocolantes, merchandising e perfis de redes sociais." }
+    icon: { title: Ícone da bolacha, text: "Só a bolacha. Para favicons, ícones de apps e sítios onde o nome já aparece por perto." }
+  variants:
+    color: Cor, para fundos claros
+    color_on_dark: Cor, para fundos escuros
+    black: Preto, uma cor
+    white: Branco, uma cor
+  colours_title: Cores
+  rules_title: Algumas regras da casa
+  rules:
+    - Deixe espaço livre à volta do logótipo, pelo menos a altura do "C" de cada lado.
+    - Não o estique, rode, mude de cor nem lhe aplique efeitos. Use as versões a uma cor quando não for possível usar cor.
+    - Sobre fotografias ou fundos carregados, escolha a versão com mais contraste.
+  contact_before: Precisa de outro formato ou de algo à medida?
+  contact_link: Fale connosco

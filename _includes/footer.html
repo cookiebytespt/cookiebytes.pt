@@ -11,6 +11,7 @@
     <li><a href="{{ t.prefix | append: '/portfolio/' | relative_url }}">{{ t.nav.work }}</a></li>
     <li><a href="{{ t.prefix | append: '/blog/' | relative_url }}">{{ t.nav.blog }}</a></li>
     <li><a href="{{ home_url }}#contact">{{ t.nav.contact }}</a></li>
+    <li><a href="{{ t.prefix | append: '/brand/' | relative_url }}">{{ t.brand.footer_link }}</a></li>
     <li><a href="{{ alt_url }}" lang="{{ alt_t.html_lang }}" hreflang="{{ alt_t.html_lang }}">{{ alt_t.name }}</a></li>
   </ul>
   <div class="footer-social">{% include social-icons.html size=20 %}</div>

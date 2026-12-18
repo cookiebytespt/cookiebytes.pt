@@ -1,0 +1,69 @@
+{%- comment -%}
+Brand kit / logo downloads, shared by /brand/ and /pt/brand/. Files live in /assets/brand/ and are listed in _data/brand.yml.
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- assign tb = t.brand -%}
+{%- assign kit = site.data.brand -%}
+{%- assign base = '/assets/brand/' | relative_url -%}
+<header class="brand-hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <p class="section-label">{{ tb.label }}</p>
+    <h1>{{ tb.hero_title_html }}</h1>
+    <p class="hero-sub">{{ tb.hero_sub }}</p>
+    <div class="brand-hero-actions">
+      <a class="btn-primary" href="{{ base }}{{ kit.zip }}" download>{{ tb.download_all }}</a>
+      <span class="brand-formats">{{ tb.formats }}</span>
+    </div>
+  </div>
+</header>
+
+<main class="brand-kit">
+  <div class="container">
+  {%- for g in kit.groups -%}
+    <section class="brand-group" id="{{ g.key }}">
+      <h2>{{ tb.groups[g.key].title }}</h2>
+      <p class="brand-group-desc">{{ tb.groups[g.key].text }}</p>
+      <div class="brand-grid brand-grid-{{ g.key }}">
+      {%- for it in g.items -%}
+        <article class="brand-card">
+          <div class="brand-tile {{ it.bg }}">
+            <img src="{{ base }}{{ it.file }}.svg" alt="{{ tb.alt }} · {{ tb.groups[g.key].title }} · {{ tb.variants[it.variant] }}" loading="lazy">
+          </div>
+          <div class="brand-card-body">
+            <p class="brand-variant">{{ tb.variants[it.variant] }}</p>
+            <div class="brand-dl">
+              <a href="{{ base }}{{ it.file }}.svg" download title="{{ tb.svg_hint }}">SVG</a>
+              <a href="{{ base }}{{ it.file }}.png" download title="{{ tb.png_hint }}">PNG</a>
+              <a href="{{ base }}{{ it.file }}.pdf" download title="{{ tb.pdf_hint }}">PDF</a>
+            </div>
+          </div>
+        </article>
+      {%- endfor -%}
+      </div>
+    </section>
+  {%- endfor -%}
+
+    <section class="brand-group" id="colours">
+      <h2>{{ tb.colours_title }}</h2>
+      <div class="brand-swatches">
+      {%- for c in kit.colours -%}
+        <div class="swatch">
+          <div class="swatch-chip" style="background: {{ c.hex }}"></div>
+          <p class="swatch-name">{{ c.name }}</p>
+          <p class="swatch-code">{{ c.hex }}</p>
+          <p class="swatch-code">RGB {{ c.rgb }}</p>
+        </div>
+      {%- endfor -%}
+      </div>
+    </section>
+
+    <section class="brand-group brand-rules">
+      <h2>{{ tb.rules_title }}</h2>
+      <ul>
+      {%- for r in tb.rules -%}<li>{{ r }}</li>{%- endfor -%}
+      </ul>
+      <p class="brand-contact">{{ tb.contact_before }} <a href="{{ home_url }}#contact">{{ tb.contact_link }}</a>.</p>
+    </section>
+  </div>
+</main>

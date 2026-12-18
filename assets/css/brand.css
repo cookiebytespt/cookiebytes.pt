@@ -1,0 +1,48 @@
+/* CookieBytes — brand kit / logo downloads (/brand/) */
+.container { max-width: 1100px; margin: 0 auto; }
+.section-label { font-family: 'DM Mono', monospace; font-size: 0.75rem; font-weight: 500; color: var(--cookie); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.9rem; }
+
+.brand-hero { padding: 10rem 2rem 3rem; position: relative; overflow: hidden; }
+.brand-hero .hero-bg { position: absolute; inset: 0; z-index: 0; background: radial-gradient(ellipse 70% 50% at 20% 0%, rgba(240,201,138,0.22) 0%, transparent 60%), radial-gradient(circle at 90% 30%, rgba(38,168,141,0.08) 0%, transparent 35%); }
+.brand-hero .container { position: relative; z-index: 1; }
+.brand-hero h1 { font-family: 'Fraunces', serif; font-size: clamp(2.8rem, 6.5vw, 5rem); font-weight: 900; line-height: 1.02; letter-spacing: -0.03em; color: var(--chip); max-width: 760px; margin-bottom: 1.4rem; animation: fadeSlideIn 0.7s 0.1s ease both; }
+.brand-hero h1 em { font-style: normal; color: var(--cookie); position: relative; }
+.brand-hero h1 em::after { content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 3px; background: var(--cookie-light); border-radius: 2px; }
+.brand-hero .hero-sub { font-size: 1.1rem; font-weight: 300; line-height: 1.65; color: var(--text-muted); max-width: 580px; animation: fadeSlideIn 0.7s 0.2s ease both; }
+.brand-hero-actions { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: 2.2rem; animation: fadeSlideIn 0.7s 0.3s ease both; }
+.brand-formats { font-family: 'DM Mono', monospace; font-size: 0.75rem; color: var(--text-muted); letter-spacing: 0.06em; }
+.btn-primary { background: var(--cookie); color: white; padding: 0.8rem 1.8rem; border-radius: 3rem; font-size: 0.92rem; font-weight: 600; text-decoration: none; transition: background 0.2s, transform 0.15s; box-shadow: 0 4px 18px rgba(201,123,58,0.35); display: inline-flex; align-items: center; gap: 0.4rem; }
+.btn-primary:hover { background: var(--cookie-dark); transform: translateY(-2px); }
+
+.brand-kit { padding: 2rem 2rem 6rem; }
+.brand-group { padding: 3rem 0; border-top: 1px solid var(--border); }
+.brand-group:first-child { border-top: none; padding-top: 1rem; }
+.brand-group h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; color: var(--chip); letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+.brand-group-desc { color: var(--text-muted); font-size: 0.98rem; line-height: 1.6; margin-bottom: 1.6rem; max-width: 640px; }
+
+.brand-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+.brand-grid-icon { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) { .brand-grid, .brand-grid-icon { grid-template-columns: 1fr; } }
+.brand-card { background: var(--soft-white); border: 1px solid var(--border); border-radius: 1.2rem; overflow: hidden; }
+.brand-tile { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; padding: 1.5rem; }
+.brand-tile.light { background: #FFFFFF; background-image: linear-gradient(45deg, #F6F1EA 25%, transparent 25%, transparent 75%, #F6F1EA 75%), linear-gradient(45deg, #F6F1EA 25%, transparent 25%, transparent 75%, #F6F1EA 75%); background-size: 20px 20px; background-position: 0 0, 10px 10px; }
+.brand-tile.dark { background: var(--chip); }
+.brand-tile img { max-width: 82%; max-height: 100%; }
+.brand-grid-icon .brand-tile img { max-width: 55%; max-height: 70%; }
+.brand-card-body { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 1.1rem; border-top: 1px solid var(--border); }
+.brand-variant { font-size: 0.9rem; font-weight: 500; color: var(--chip); }
+.brand-dl { display: flex; gap: 0.4rem; }
+.brand-dl a { font-family: 'DM Mono', monospace; font-size: 0.72rem; letter-spacing: 0.06em; color: var(--cookie-dark); text-decoration: none; border: 1px solid var(--border); border-radius: 1rem; padding: 0.3rem 0.7rem; background: white; transition: border-color 0.2s, color 0.2s, background 0.2s; }
+.brand-dl a:hover { border-color: var(--cookie); background: var(--cookie); color: white; }
+
+.brand-swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; margin-top: 1.2rem; }
+@media (max-width: 760px) { .brand-swatches { grid-template-columns: repeat(2, 1fr); } }
+.swatch-chip { aspect-ratio: 3 / 2; border-radius: 0.9rem; border: 1px solid var(--border); margin-bottom: 0.6rem; }
+.swatch-name { font-weight: 600; color: var(--chip); font-size: 0.92rem; }
+.swatch-code { font-family: 'DM Mono', monospace; font-size: 0.72rem; color: var(--text-muted); letter-spacing: 0.04em; }
+
+.brand-rules ul { list-style: none; display: grid; gap: 0.6rem; margin: 1rem 0 1.6rem; max-width: 720px; }
+.brand-rules li { display: flex; gap: 0.6rem; font-size: 0.95rem; color: var(--text-muted); line-height: 1.55; }
+.brand-rules li::before { content: '🍪'; font-size: 0.8rem; flex-shrink: 0; margin-top: 0.2rem; }
+.brand-contact { font-size: 0.95rem; color: var(--text-muted); }
+.brand-contact a { color: var(--cookie); font-weight: 500; }

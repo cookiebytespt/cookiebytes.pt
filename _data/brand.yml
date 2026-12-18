@@ -1,0 +1,27 @@
+# Downloadable logo files, served from /assets/brand/. Shown on /brand/ and /pt/brand/.
+# Regenerate the files with _brand-kit/generate.py if the logo changes; `bg` is the preview tile colour.
+zip: cookiebytes-logos.zip
+groups:
+  - key: horizontal
+    items:
+      - { file: cookiebytes-logo-horizontal-color,         variant: color,         bg: light }
+      - { file: cookiebytes-logo-horizontal-color-on-dark, variant: color_on_dark, bg: dark }
+      - { file: cookiebytes-logo-horizontal-black,         variant: black,         bg: light }
+      - { file: cookiebytes-logo-horizontal-white,         variant: white,         bg: dark }
+  - key: stacked
+    items:
+      - { file: cookiebytes-logo-stacked-color,            variant: color,         bg: light }
+      - { file: cookiebytes-logo-stacked-color-on-dark,    variant: color_on_dark, bg: dark }
+      - { file: cookiebytes-logo-stacked-black,            variant: black,         bg: light }
+      - { file: cookiebytes-logo-stacked-white,            variant: white,         bg: dark }
+  - key: icon
+    items:
+      - { file: cookiebytes-icon-color,                    variant: color,         bg: light }
+      - { file: cookiebytes-icon-black,                    variant: black,         bg: light }
+      - { file: cookiebytes-icon-white,                    variant: white,         bg: dark }
+colours:
+  - { name: Chip,   hex: "#2D1E0F", rgb: "45 30 15" }
+  - { name: Cookie, hex: "#C97B3A", rgb: "201 123 58" }
+  - { name: Dough,  hex: "#D4893F", rgb: "212 137 63" }
+  - { name: Choc,   hex: "#7A3E10", rgb: "122 62 16" }
+  - { name: Cream,  hex: "#FDF6EC", rgb: "253 246 236" }
